@@ -1,0 +1,52 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+}
+header{
+    background-color: darkblue;
+    padding: 1rem;
+    text-align:center;
+    color:beige;
+}
+nav{
+    display:flex;
+    flex-wrap:wrap;
+    justify-contet:center;
+    background: deeppink;
+
+}
+nav a{
+    color:beige;
+    padding:0.8rem;
+    text-decoration: none;
+}
+nav a:hover{
+    background-color: coral;
+}
+main{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minimax(250px,1fr));
+    gap: 1rem;
+    border-radius: 8px;
+}
+article{
+    background: beige;
+    padding: 1rem;
+    border-radius: 8px;
+}
+footer{
+    background: magenta;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+
+}
+@media (max-width: 600px){
+    header{
+        font-size: 1.2rem;
+    }
+    nav a{
+        flex: 1 1 100%;
+        text-align: centre;
+    }
+}
